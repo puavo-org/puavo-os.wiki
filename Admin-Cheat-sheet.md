@@ -5,15 +5,18 @@ This page gathers some typical situations faced by system admins and commands ne
 ## Basic information about device and image
 
 Find out image version or release name
-```# less /etc/puavo-image/name
-# less /etc/puavo-image/release```
+
+```$ less /etc/puavo-image/name
+   $ less /etc/puavo-image/release```
  
 Find out kernel version
-```# uname -a```
+
+```$ uname -a```
 
 Find out information about available mass storage devices
-```# parted -l
-# fdisk -l```
+
+```$ parted -l
+   $ fdisk -l```
 
 
 ## Basic service handling on Puavo-os devices 
@@ -23,22 +26,22 @@ services, mount points, devices or sockets. To control a unit, a fullname with s
 Here are some of the basic commands.
 
 Show system status.
-```# systemctl status```
+```$ systemctl status```
 
 List running units.
-`# systemctl` or `# systemctl list-units`
+`$ systemctl` or `# systemctl list-units`
 
 List available unit files.
-`# systemctl list-unit-files`
+`$ systemctl list-unit-files`
 
 List failed units.
-`# systemctl --failed`
+`$ systemctl --failed`
 
 Start a unit. a Fullname of the unit with suffix must be given.
-`# systemctl start unit`
-`# systemctl stop unit`
-`# systemctl restart unit`
-`# `
+`$ systemctl start unit`
+`$ systemctl stop unit`
+`$ systemctl restart unit`
+`$ `
 
 
 ## Examining system log files
