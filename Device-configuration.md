@@ -24,6 +24,105 @@ Puavo-conf is a commandline tool to get and set Puavo Configuration parameters. 
 List available parameters and their current values.
 ``` $ puavo-conf```
 
+### List of Puavo Conf parameters
+
+| Puavo Conf Parameter				|  Functionality        |
+|-----------------------------------------------|-----------------------|
+|puavo.acpi.wakeup.enabled			|			|
+|puavo.admin.personally_administered		|			|
+|puavo.admin.primary_user			|			|
+|puavo.audio.pa.default_sink			|			|
+|puavo.audio.pa.default_source			|			|
+|puavo.autopilot.enabled			|			|
+|puavo.autopilot.mode				|			|
+|puavo.autopilot.password			|			|
+|puavo.autopilot.username			|			|
+|puavo.autopoweroff.daytime_end_hour		|			|
+|puavo.autopoweroff.daytime_start_hour		|			|
+|puavo.autopoweroff.enabled			|			|
+|puavo.autopoweron.enabled			|			|
+|puavo.desktop.background			|			|
+|puavo.desktop.dconf.settings			|			|
+|puavo.desktop.devilspie.scripts		|			|
+|puavo.desktop.environment			|			|
+|puavo.desktop.keyboard.layout			|			|
+|puavo.desktop.keyboard.variant			|			|
+|puavo.desktop.vendor.logo			|			|
+|puavo.graphics.driver				|			|
+|puavo.greeter.background.default		|			|
+|puavo.greeter.background.firstlogin		|			|
+|puavo.greeter.background.mode			|			|
+|puavo.greeter.background.random.subdir		|			|
+|puavo.guestlogin.enabled			|			|
+|puavo.guestlogin.mode				|			|
+|puavo.hosttype					|			|
+|puavo.hw-tools.hpfancontrol.enabled		|			|
+|puavo.image.automatic_updates			|			|
+|puavo.image.download.ratelimit			|			|
+|puavo.image.overlay				|			|
+|puavo.image.path				|			|
+|puavo.image.preferred				|			|
+|puavo.image.series.urls			|			|
+|puavo.kernel.arguments				|			|
+|puavo.kernel.modules.blacklist			|			|
+|puavo.kernel.version				|			|
+|puavo.l10n.locale				|			|
+|puavo.mounts.by_user_from_bootserver.enabled	|			|
+|puavo.mounts.extramounts			|			|
+|puavo.mounts.nethomes.enabled			|			|
+|puavo.nonfree.smartboard.enabled		|			|
+|puavo.nonfree.ti_nspire_cx_cas.enabled		|			|
+|puavo.onscreenkeyboard.enabled			|			|
+|puavo.pm.lidsuspend.enabled			|			|
+|puavo.pm.nmi_watchdog.enabled			|			|
+|puavo.pm.sata_alpm.enabled			|			|
+|puavo.pm.suspend.enabled			|			|
+|puavo.pm.wireless.enabled			|			|
+|puavo.printing.default_printer			|			|
+|puavo.printing.default_uri			|			|
+|puavo.printing.dnssd.enabled			|			|
+|puavo.printing.jetpipe.enabled			|			|
+|puavo.profiles.list				|			|
+|puavo.serialconsole.enabled			|			|
+|puavo.service.ModemManager.enabled		|			|
+|puavo.service.NetworkManager.enabled		|			|
+|puavo.service.avahi-daemon.enabled		|			|
+|puavo.service.nscd.enabled			|			|
+|puavo.service.nslcd.enabled			|			|
+|puavo.service.puavo-vpn-client-dnsmasq.enabled	|			|
+|puavo.service.puavo-vpn-client-openvpn.enabled	|			|
+|puavo.service.rpc-gssd.enabled			|			|
+|puavo.support.image_changelog_url		|			|
+|puavo.support.new_bugreport_browser		|			|
+|puavo.support.new_bugreport_url		|			|
+|puavo.support.show_accesscontrols_for		|			|
+|puavo.support.ssh_access_timeout		|			|
+|puavo.support.vino_network_interface		|			|
+|puavo.swap.local.enabled			|			|
+|puavo.time.timezone				|			|
+|puavo.vpn.client.remote_servers		|			|
+|puavo.webmenu.feedback.enabled			|			|
+|puavo.wireless.ap.channels			|			|
+|puavo.wireless.ap.reconf_interval		|			|
+|puavo.wireless.ap.report_interval		|			|
+|puavo.wireless.ap.rssi_kick.interval		|			|
+|puavo.wireless.ap.rssi_kick.threshold		|			|
+|puavo.wireless.ap.tx.power			|			|
+|puavo.wireless.ap.tx.power.2g			|			|
+|puavo.wireless.ap.tx.power.5g			|			|
+|puavo.www.apiserver				|			|
+|puavo.www.homepage				|			|
+|puavo.xbacklight.brightness			|			|
+|puavo.xbacklight.enabled			|			|
+|puavo.xorg.inputs.hitachi.calibration		|			|
+|puavo.xorg.intel_backlight			|			|
+|puavo.xorg.noaccel				|			|
+|puavo.xorg.server				|			|
+|puavo.xrandr.args				|			|
+|puavo.xrandr.forced				|			|
+|puavo.xsessions.default			|			|
+|puavo.xsessions.locked				|			|
+
 ## Kernel-parameters
 
 Kernel parameters can be set using the devices configuration page and the Kernel parameter field.
