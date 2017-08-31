@@ -1,9 +1,9 @@
 Normal Puavo desktop session is the default Gnome shell based desktop on Puavo-os. Puavo-os includes following 
 special desktop sessions:
-* puavo-desktop - default desktop
-* puavo-desktop-bigtouch - desktop for big touch screens
-* puavo-infotv.desktop - digital signage session
-* puavo-webkiosk.desktop - webkiosk desktop with guest login and auto logout
+* `puavo-desktop` - default desktop
+* `puavo-desktop-bigtouch` - desktop for big touch screens
+* `puavo-infotv` - digital signage session
+* `puavo-webkiosk` - webkiosk desktop with guest login and auto logout
 
 ## Bigtouch session
 
