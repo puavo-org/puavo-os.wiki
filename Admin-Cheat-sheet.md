@@ -32,21 +32,36 @@ services, mount points, devices or sockets. To control a unit, a fullname with s
 Here are some of the basic commands.
 
 Show system status.
-```$ systemctl status```
+```
+$ systemctl status
+```
 
 List running units.
-`$ systemctl` or `# systemctl list-units`
+```
+$ systemctl` or `# systemctl list-units
+```
 
 List available unit files.
-`$ systemctl list-unit-files`
+```
+$ systemctl list-unit-files
+```
 
 List failed units.
-`$ systemctl --failed`
+```
+$ systemctl --failed
+```
 
-Start a unit. a Fullname of the unit with suffix must be given.
-`$ systemctl start unit`
-`$ systemctl stop unit`
-`$ systemctl restart unit`
+Start, stop and restart a unit. a Fullname of the unit with suffix must be given.
+```
+$ systemctl start unit
+$ systemctl stop unit
+$ systemctl restart unit
+```
+For example:
+```
+$ systemctl start puavo-wlanap.service 
+```
+
 `$ `
 
 
@@ -57,32 +72,48 @@ Puavo-os is based on Debian Strech and therefore system log files are handled by
 ### Using journalctl
 
 View basic logs
-`# journalctl`
+```
+$ journalctl
+```
 
 View logs from the current boot
-`# journalctl -b`
+```
+$ journalctl -b
+```
 
 View log within a certain time window
-`# journalctl --since "08:00:00" --until "09:00:00"`
-`# journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"`
+```
+$ journalctl --since "08:00:00" --until "09:00:00"
+$ journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"
+``
 
 To follow logs in realtime
-`# journalctl -f`
+```
+$ journalctl -f
+```
 
 ### Using syslog
 
 Read syslog using the text editor/viewer you prefer
-`# less /var/log/syslog`
+```
+$ less /var/log/syslog
+```
 
 Follow syslog in realtime
-`# tail -f /var/log/syslog` 
+```
+$ tail -f /var/log/syslog
+``` 
 
 
 ## Laptop maintenace
 
 Updating devices configuration and launch image update.
-`# puavo-update-client`
+```
+$ puavo-update-client
+```
 
 Find out if the laptop is using image overlay.
-`# cat /proc/cmdline`
+```
+$ cat /proc/cmdline
+```
 
