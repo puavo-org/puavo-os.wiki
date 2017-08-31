@@ -1,61 +1,79 @@
-## Puavo-os - Admins cheat sheet
+# Puavo-os - Admins cheat sheet
 
 This page gathers some typical situations faced by system admins and commands needed to solve them.
 
-## Examinig system log files
+## Basic information about device and device image
+
+## Find out image version or release name
+`# less /etc/puavo-image/name`
+`# less /etc/puavo-image/release`
+ 
+Find out kernel version
+`# uname -a`
+
+Find out information about available mass storage devices
+`# parted -l`
+`# fdisk -l`
+
+
+## Basic service handling on Puavo-os devices 
+As Puavo-os uses systemd as init the services are mostly managed via `systemctl`. Systemctl uses the name unit to refer to 
+services, mount points, devices or sockets. To control a unit, a fullname with suffix (.service, .socket etc.)  must be given.
+
+Here are some of the basic commands.
+
+Show system status.
+`# systemctl status`
+
+List running units.
+`# systemctl` or `# systemctl list-units`
+
+List available unit files.
+`# systemctl list-unit-files`
+
+List failed units.
+`# systemctl --failed`
+
+Start a unit. a Fullname of the unit with suffix must be given.
+`# systemctl start unit`
+`# systemctl stop unit`
+`# systemctl restart unit`
+`# `
+
+
+## Examining system log files
 
 Puavo-os is based on Debian Strech and therefore system log files are handled by journalctl. Still the old syslog file is also available.
 
 ### Using journalctl
 
 View basic logs
-
 `# journalctl`
 
 View logs from the current boot
-
-`# journalctl -b
+`# journalctl -b`
 
 View log within a certain time window
-
 `# journalctl --since "08:00:00" --until "09:00:00"`
 `# journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"`
 
 To follow logs in realtime
-
 `# journalctl -f`
 
+### Using syslog
 
-## Givin remote assistance via VNC remote desktop
+Read syslog using the text editor/viewer you prefer
+`# less /var/log/syslog`
 
-Using remote desktop connection is useful when you need to do desktop testing or problem solving from distant location. To start vnc connection, a server process needs to be started first. This can be launched in two different ways.
-
-### Allowing VNC connections with a desktop applet (using users rights)
-
-A user logged on to a desktop session can allow remote VNC connections using desktop applet. Remote access applet is located at the desktop panel. 
-
-
-## Allow VNC connections using x11vnc
-
-To start a x11vnc server root privileges are needed. The server can be started using a dedicated script from the terminal using ´´adm-x11vnc´´.
-
-The script asks you to select the DISPLAY you want to access remotely.
-
-´´root@toimisto-videoedit-flyer:~$ adm-x11vnc 
-The following user sessions are available:
-
-    1) Debian-gdm (117) on tty1 DISPLAY=:0
-    2) asokero (12044) on tty2 DISPLAY=:1
-
-> Your choice: [2]´´
+Follow syslog in realtime
+`# tail -f /var/log/syslog` 
 
 
-### Connecting with VNC client
+## Laptop maintenace
 
-To connect to the the VNC server you can you the VNC client of your preference (vinagre, remmina etc.). 
+Updating devices configuration and launch image update.
+`# puavo-update-client`
 
-In order to connect to a fat client running behind a boot server through a VPN tunnel you might have to use port forwarding:
-´ssh -A adm-username@bootX.organization.domain.fi -L 1234:client-running-vnv-server.ltsp.organization.domain.fi:5900´
-
-
+Find out if the laptop is using image overlay.
+`# cat /proc/cmdline`
 
