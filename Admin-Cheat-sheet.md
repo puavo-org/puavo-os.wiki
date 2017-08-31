@@ -6,17 +6,23 @@ This page gathers some typical situations faced by system admins and commands ne
 
 Find out image version or release name
 
-```$ less /etc/puavo-image/name
-   $ less /etc/puavo-image/release```
+```
+$ less /etc/puavo-image/name
+$ less /etc/puavo-image/release
+```
  
 Find out kernel version
 
-```$ uname -a```
+```
+$ uname -a
+```
 
 Find out information about available mass storage devices
 
-```$ parted -l
-   $ fdisk -l```
+```
+$ parted -l
+$ fdisk -l
+```
 
 
 ## Basic service handling on Puavo-os devices 
