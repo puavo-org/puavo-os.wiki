@@ -13,7 +13,7 @@ In case such a device has many different users, setting proper system wide defau
 * **Xrandr settings** - this setting defines the xrandr commands executed while starting the login screen. On desktop session these commands are handed over to the gsettings-daemon. 
 Xrandr settings are defined by inserting the actual xrandr line inside `command=""` syntax.
 
-###Examples
+### Examples
 
 **Example 1.** Set outputs VGA1 and DVI1 cloned
 `command="xrandr --output VGA1 --mode 1440x900_60.00 --output DVI1 --same-as VGA1"`
