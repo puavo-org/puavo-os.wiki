@@ -1,4 +1,4 @@
-# Puavo-os - Admins cheat sheet
+# Cheat sheet for system admins
 
 This page gathers some typical situations faced by system admins and commands needed to solve them.
 
