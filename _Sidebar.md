@@ -11,7 +11,7 @@
 
 
 **How-to guides for maintenace/system admins**
-- [Cheat sheet for system admins](Admin-Cheat-sheet.md)
+- [Cheat sheet for system admins](Admin-Cheat-sheet)
 - [How-to: Display settings](https://github.com/puavo-org/puavo-os/wiki/HowTo:-Manage-device-display-settings)
 - Sound settings
 - [How-to: Remote assistance](https://github.com/puavo-org/puavo-os/wiki/HowTo:-Remote-desktop-assistance)
