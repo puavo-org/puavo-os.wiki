@@ -38,7 +38,9 @@ $ systemctl status
 
 List running units.
 ```
-$ systemctl` or `# systemctl list-units
+$ systemctl` 
+or 
+`$ systemctl list-units
 ```
 
 List available unit files.
@@ -51,7 +53,7 @@ List failed units.
 $ systemctl --failed
 ```
 
-Start, stop and restart a unit. a Fullname of the unit with suffix must be given.
+Start, stop and restart a unit. A fullname of the unit with suffix must be given.
 ```
 $ systemctl start unit
 $ systemctl stop unit
@@ -61,9 +63,6 @@ For example:
 ```
 $ systemctl start puavo-wlanap.service 
 ```
-
-`$ `
-
 
 ## Examining system log files
 
