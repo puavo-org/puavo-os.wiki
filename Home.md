@@ -1,3 +1,5 @@
-![Puavo-os logo](https://github.com/puavo-org/puavo-os/blob/master/rules/art/files/puavo-art/puavo-os_logo-gray.svg)
+Welcome to the Puavo OS handbook!
 
-Welcome to the puavo-os wiki!
+![Puavo OS logo](https://github.com/puavo-org/puavo-os/blob/master/rules/art/files/puavo-art/puavo-os_logo-gray-300px.png)
+
+This wiki hosts technical documentation about Puavo OS and hints and quides for system administrators.
