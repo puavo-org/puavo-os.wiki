@@ -75,30 +75,30 @@ View basic logs
 $ journalctl
 ```
 
-View logs from the current boot
+View logs from the current boot.
 ```
 $ journalctl -b
 ```
 
-View log within a certain time window
+View log within a certain time window.
 ```
 $ journalctl --since "08:00:00" --until "09:00:00"
 $ journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"
-``
+```
 
-To follow logs in realtime
+To follow logs in realtime.
 ```
 $ journalctl -f
 ```
 
 ### Using syslog
 
-Read syslog using the text editor/viewer you prefer
+Read syslog using the text editor/viewer you prefer.
 ```
 $ less /var/log/syslog
 ```
 
-Follow syslog in realtime
+Follow syslog in realtime.
 ```
 $ tail -f /var/log/syslog
 ``` 
