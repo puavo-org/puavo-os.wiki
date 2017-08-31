@@ -13,11 +13,11 @@ default settings. Most of the UI modifications are made with Bigtouch user exper
 
 ### Activation
 
-Bigtouch session is currently activated on a single device using ´puavo.xsessions.default´ puavo-conf. To activate 
-big touch session edit the device at Puavo web and set ´puavo.xsessions.default=puavo-desktop-bigtouch´ to kernel parameters.
+Bigtouch session is currently activated on a single device using `puavo.xsessions.default` puavo-conf. To activate 
+big touch session edit the device at Puavo web and set `puavo.xsessions.default=puavo-desktop-bigtouch` to kernel parameters.
 
 ### Maximised window mode
 
-To make the windows/applications always open maximised mode you can set puavo.desktop.devilspie.scripts=maximize_windows 
+To make the windows/applications always open maximised mode you can set `puavo.desktop.devilspie.scripts=maximize_windows` 
 to device kernel parameters.
 
