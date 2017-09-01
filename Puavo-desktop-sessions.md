@@ -7,8 +7,8 @@ special desktop sessions:
 
 ## Bigtouch session
 
-Big touch session is designed to be used on large classroom touchscreens. It is mean to be simple and touch input 
-friendly environment for classroom use. Bigtouch session is basically a standard Gnome 3 session with some custom 
+Big touch session is designed to be used on large classroom touchscreens. It is meant to be simple and touch input 
+friendly environment for classroom use. Bigtouch session is basically a standard Gnome 3 session with a few custom 
 default settings. Most of the UI modifications are made with Bigtouch user experience Gnome-shell extension.  
 
 ### Activation
