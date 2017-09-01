@@ -83,6 +83,12 @@ View logs from the current boot.
 $ journalctl -b
 ```
 
+View logs from the previous boot:
+```
+$ journalctl -b -1
+```
+You can substitute `-1` with `-2` to see an even earlier boot. Use `journalctl --list-boots` to see the archived logs from previous boots (the first column is the index, use that instead of `-1`). If there are no archived logs, then someone has configured the system to not retain previous logs. This should **not** happen in PuavoOS.
+
 View log within a certain time window.
 ```
 $ journalctl --since "08:00:00" --until "09:00:00"
