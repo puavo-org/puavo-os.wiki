@@ -26,17 +26,16 @@ $ fdisk -l
 
 
 ## Basic service handling on Puavo-os devices 
-As Puavo-os uses systemd as init the services are mostly managed via `systemctl`. Systemctl uses the name unit to refer to 
-services, mount points, devices or sockets. To control a unit, a fullname with suffix (.service, .socket etc.)  must be given.
+As Puavo-os uses systemd as init the services are mostly managed via `systemctl`. Systemctl uses the name unit to refer to services, mount points, devices or sockets. To control a unit, a fullname with suffix (.service, .socket etc.) must be given.
 
 Here are some of the basic commands.
 
-Show system status.
+Show system status:
 ```
 $ systemctl status
 ```
 
-List running units.
+List running units:
 ```
 $ systemctl
 ```
@@ -47,17 +46,17 @@ or
 $ systemctl list-units
 ```
 
-List available unit files.
+List available unit files:
 ```
 $ systemctl list-unit-files
 ```
 
-List failed units.
+List failed units:
 ```
 $ systemctl --failed
 ```
 
-Start, stop and restart a unit. A full name of the unit with suffix must be given.
+Start, stop or restart a unit (if the unit is a service, you can omit the `.service` from the end):
 ```
 $ systemctl start unit
 $ systemctl stop unit
@@ -74,7 +73,7 @@ Puavo-os is based on Debian Strech and therefore system log files are handled by
 
 ### Using journalctl
 
-View basic logs
+View basic logs. The first line of the output says where the logs start from:
 ```
 $ journalctl
 ```
@@ -93,6 +92,11 @@ $ journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"
 To follow logs in realtime:
 ```
 $ journalctl -f
+```
+
+To see logs from a single unit only (use this with `-f` to see the log in realtime):
+```
+$ journalctl -u <unit name>
 ```
 
 ### Using syslog
