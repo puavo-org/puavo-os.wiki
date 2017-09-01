@@ -4,7 +4,6 @@
 
 **Puavo OS basics**
 - Building Puavo OS
-- Puavo-pkg
 - [Device Configuration](https://github.com/puavo-org/puavo-os/wiki/Device-configuration)
 - Summary of puavo scripts
 - [Desktop session types](https://github.com/puavo-org/puavo-os/wiki/Puavo-desktop-sessions)
