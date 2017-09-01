@@ -13,13 +13,13 @@ components behave and can be tuned from multiple sources.
 To use define the Puavo Conf parameters from the Puavo web interface there are currently three main ways to do it at the devices
 settings page.
 - Standard configuration fields (such as xrandr)
-- Tags field (support for legazy tags)
+- Tags field (support for legacy tags)
 - Kernel parameters field (to set any Puavo Conf parameter using `puavo.parameter=value`)
 
 
 ### puavo-conf from the command line
 
-Puavo-conf is a commandline tool to get and set Puavo Configuration parameters. Parameters are KEY-VALUE pairs.
+Puavo-conf is a command line tool to get and set Puavo Configuration parameters. Parameters are KEY-VALUE pairs.
 
 List available parameters and their current values.
 ``` $ puavo-conf```
@@ -123,12 +123,12 @@ List available parameters and their current values.
 |puavo.xsessions.default			|			|
 |puavo.xsessions.locked				|			|
 
-## Kernel-parameters
+## Kernel parameters
 
 Kernel parameters can be set using the devices configuration page and the Kernel parameter field.
 
-The following kernel-parameters are found to be useful with certain netboot devices or laptops. 
-They are usually used to fix device specific problems or to add debug functionality.
+The following kernel parameters are found to be useful with certain netboot devices or laptops. 
+They are usually used to fix device-specific problems or to add debug functionality.
 
 Kernel parameters can be set via Puavo device settings to all device types except ``bootserver``.
 
