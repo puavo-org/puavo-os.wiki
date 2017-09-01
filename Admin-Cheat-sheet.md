@@ -38,9 +38,13 @@ $ systemctl status
 
 List running units.
 ```
-$ systemctl` 
-or 
-`$ systemctl list-units
+$ systemctl
+```
+
+or
+
+```
+$ systemctl list-units
 ```
 
 List available unit files.
@@ -53,7 +57,7 @@ List failed units.
 $ systemctl --failed
 ```
 
-Start, stop and restart a unit. A fullname of the unit with suffix must be given.
+Start, stop and restart a unit. A full name of the unit with suffix must be given.
 ```
 $ systemctl start unit
 $ systemctl stop unit
@@ -86,7 +90,7 @@ $ journalctl --since "08:00:00" --until "09:00:00"
 $ journalctl --since "YYYY-MM-DD" --until "YYYY-MM-DD"
 ```
 
-To follow logs in realtime.
+To follow logs in realtime:
 ```
 $ journalctl -f
 ```
