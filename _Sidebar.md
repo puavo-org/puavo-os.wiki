@@ -9,7 +9,7 @@
 - [Desktop session types](https://github.com/puavo-org/puavo-os/wiki/Puavo-desktop-sessions)
 
 
-**How-to guides for maintenace/system admins**
+**How-to guides for maintenance/system admins**
 - [Cheat sheet for system admins](Admin-Cheat-sheet)
 - [How-to: Display settings](https://github.com/puavo-org/puavo-os/wiki/HowTo:-Manage-device-display-settings)
 - Sound settings
