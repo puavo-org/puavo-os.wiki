@@ -190,6 +190,7 @@ devices under one school by editing the school settings.
 | ``rm_session_service:SERVICE_NAME``          | Remove desktop session service SERVICE_NAME. |
 | ``rm_system_service:SERVICE_NAME``           | Remove system service SERVICE_NAME. |
 | ``smartboard``                               | Use smartboard software on this host (use smartboard license). |
+| ``use_puavo_printer_permissions``            | Configure printers according to settings in Puavo.  Default on fatclients, but with this tag also applies other types of hosts. |
 | ``use_remotemounts``                         | Mount homedir and shared folders from the boot server to the laptop. Even if ``no_use_remotemounts`` is defined, only in images after 29.1.2015 | 
 | ``use_sharedir_mounts``                      | Mount homedir and shared folders from the boot server to the laptop. |
 | ``wlanap_channels:CH[:CH]...``                            | Manual channel selection. Radios will be tuned to given channels. If the list has fewer channels than the host has radios, leftover radios will use automatic channel selection. |
