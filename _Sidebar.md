@@ -14,3 +14,4 @@
 - [How-to: Display settings](https://github.com/puavo-org/puavo-os/wiki/HowTo:-Manage-device-display-settings)
 - Sound settings
 - [How-to: Remote assistance](https://github.com/puavo-org/puavo-os/wiki/HowTo:-Remote-desktop-assistance)
+- [How-to: Extra boot script](https://github.com/puavo-org/puavo-os/wiki/How-to:-Extra-boot-script)
