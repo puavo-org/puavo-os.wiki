@@ -130,3 +130,14 @@ Find out if the laptop is using image overlay.
 $ cat /proc/cmdline
 ```
 
+### Change partition sizes in installed system
+It is possible e.g. to shrink home and enlarge images partition on-the-fly with the following steps.
+Please observe that this should be done in installer; doing it with runlevel 5 and logged in user
+will probably break the system.
+```
+resize2fs -fp /dev/mapper/puavo-home 50G
+lvreduce -L 50G /dev/mapper/puavo-home
+e2fsck -f /dev/mapper/puavo-home
+mount /dev/mapper/puavo-home /home/
+lvextend -r -L +10G /dev/puavo/images
+```
